@@ -1,0 +1,601 @@
+/* ---------- فونت ---------- */
+@font-face {
+  font-family: 'IRANSans';
+  src: url('https://cdn.fontcdn.ir/Font/Persian/IranSans/IranSans.woff2') format('woff2'),
+       url('https://cdn.fontcdn.ir/Font/Persian/IranSans/IranSans.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* ---------- بدنه ---------- */
+body {
+  margin: 0;
+  font-family: 'Vazir', 'IRANSans', Tahoma, sans-serif;
+  direction: rtl;
+  background: rgb(235, 232, 228);
+  color: #333;
+}
+
+h1,h2,h3,h4,h5 {
+  font-family: 'YekanBakh', Tahoma, sans-serif;
+  color: #004080;
+  margin-top: 0;
+}
+
+header, footer {
+  background-color: #004080;
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+.logo{
+  width: 110px;
+  height: 90px;
+  align-items: flex-start;
+  margin-right: 10px;
+}
+.logo-text{
+  font-weight: bold;
+  font-size: 20px;
+  margin-right: 15px;
+  margin-left:auto;
+}
+/* ---------- جستجو ---------- */
+.search-container {
+  position: relative;
+  width: 350px;
+}
+
+.search-container input[type="search"] {
+  width: 100%;
+  padding: 12px 40px 12px 15px;
+  font-size: 1.1rem;
+  border: 2px solid #004080;
+  border-radius: 30px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.search-container input[type="search"]:focus {
+  border-color: #007acc;
+  box-shadow: 0 0 6px #007acc88;
+}
+
+.search-container svg {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  fill: #004080;
+  pointer-events: none;
+}
+
+/* ---------- میدل باکس ---------- */
+.middle-box {
+  width: 94%;
+  height: 100px;
+  margin: 10px auto;
+  background-color: #fefcf8;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  font-size: 1.2rem;
+  color: #004080;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;    
+}
+.linkproject-box {
+  width: 140px;
+  background-color: #004080;
+  border-radius: 7px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  font-family: 'Vazir', Tahoma, sans-serif;
+  font-size:17px;
+  color: white; 
+  padding: 10px 15px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.logo-inst {
+  width: 50px;
+  height: 50px;
+  margin-left:50px;
+  margin-right: 10px;
+}
+
+.text-inst {
+  font-weight: bold;
+  margin-right: auto;
+  direction:ltr;
+}
+.middle-box1 {
+  width: 97%;
+  height: 160px;
+  margin: 10px auto;
+  background-color: #fefcf8;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  font-size: 1.2rem;
+  color: #004080;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 110px;
+}
+.amiran{
+  width: 240px;
+  
+}
+.vector-item {
+  text-align: center;
+}
+
+.vector-item img {
+  width: 105px;
+  height: 90px;
+  display: block;
+  margin: 0 auto;
+}
+
+.vector-item p {
+  margin-top: 8px;
+  font-size: 17px;
+  color: #004080;
+  font-weight: bold;
+}
+
+/* ---------- پروژه ---------- */
+.project-box {
+  width: 97%;
+  margin: 20px auto;
+  background-color: #fefcf8;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  font-family: 'Vazir', Tahoma, sans-serif;
+  font-size: 1.2rem;
+  color: #004080;
+}
+
+.titr-project {
+  text-align: center;
+  font-weight: bold;
+}
+
+.project-items {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 10px;
+  padding-bottom: 10px;
+  height:360px;
+}
+
+.view-box {
+  width: 270px;
+  height: 300px;
+  border-radius: 7px;
+  box-shadow: 0 5px 8px rgba(0,0,0,0.3);
+  display: flex;
+  justify-content: center;
+  font-size: 1.1rem;
+  color: #004080;
+  flex: 0 0 auto;
+  margin: 15px auto;
+  overflow: hidden;
+  background: white;
+}
+
+.view-box img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+/* ---------- دکمه مشاهده ---------- */
+.link-view {
+  width: 200px;
+  height: 50px;
+  background-color: #004080;
+  border-radius: 7px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  align-items: center;
+  font-family: 'Vazir', Tahoma, sans-serif;
+  font-size: 1.1rem;
+  color: white;
+  float: right;
+  text-align: center;
+  line-height: 50px;
+}
+
+/* ---------- اسلایدر اختصاصی ---------- */
+.slider-container {
+  width: 100%;
+  height: 505px;
+  overflow: hidden;
+  border-radius: 10px;
+  position: relative;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  background: #000;
+  margin-top: 15px;
+}
+
+.custom-slides {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+  height: 100%;
+}
+
+.custom-slides img {
+  flex: 0 0 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* دایره‌های پایین */
+.custom-dots {
+  position: absolute;
+  bottom: 15px;
+  width: 100%;
+  text-align: center;
+  z-index: 10;
+}
+
+.custom-dot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 12px;
+  height: 12px;
+  margin: 0 6px;
+  background: rgba(255,255,255,0.8);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.custom-dot.active {
+  background: #fff;
+  transform: scale(1.4);
+}
+
+/* ---------- منو ---------- */
+.container {
+  display: flex;
+  padding: 10px 20px;
+  gap: 20px;
+  min-height: 850px;
+  box-sizing: border-box;
+  align-items: stretch;
+}
+
+nav {
+  width: 290px;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav li {
+  border-bottom: 1px solid #eee;
+  position: relative;
+}
+
+/* آیتم اصلی منو */
+nav li > a.main-menu {
+  display: flex;
+  flex-direction: row; /* متن + آیکون سمت راست */
+  align-items: center;
+  justify-content: space-between; /* فاصله از + */
+  padding: 12px 20px;
+  color: #004080;
+  font-weight: bold;
+  text-decoration: none;
+}
+ 
+/* بخش راست (آیکون + متن) */
+nav .menu-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* آیکون svg */
+nav .menu-icon {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
+/* آیکون بازشونده ( + ) */
+nav .toggle-icon {
+  font-size: 18px;
+  font-weight: bold;
+  color: #004080;
+  margin-right: 10px;
+  transition: transform 0.2s ease;
+}
+
+nav li.active > a.main-menu .toggle-icon {
+  color: white;
+  content: "−"; /* ولی این بخش فقط با CSS درست عمل نمی‌کنه */
+}
+
+/* حالت هاور و اکتیو */
+nav li > a.main-menu:hover {
+  background-color: #e0f0ff;
+  color: #002752;
+}
+
+nav li.active > a.main-menu {
+  background-color: #004080;
+  color: white;
+}
+
+nav li.active > a.main-menu .toggle-icon {
+  color: white;
+}
+
+/* زیرمنو */
+nav li > ul.submenu {
+  max-height: 0;
+  overflow: hidden;
+  background: #fefefe;
+  border: 1px solid #ccc;
+  margin: 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 0;
+  transition: max-height 0.3s ease, padding 0.3s ease;
+}
+
+nav li.active ul.submenu {
+  padding: 10px 0;
+  max-height: 500px;
+}
+
+ul.submenu li a.submenu-item {
+  font-weight: normal;
+  padding: 8px 20px 8px 40px;
+  color: #333;
+  display: block;
+  text-decoration: none;
+}
+
+ul.submenu li a.submenu-item:hover {
+  background-color: #cce6ff;
+  color: #004080;
+}
+
+ul.submenu li a.submenu-item.active-submenu {
+  background-color: #004080;
+  color: white;
+}
+
+main {
+  flex: 1;
+  background: white;
+  border-radius: 6px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  overflow-y: auto;
+}
+
+/* ---------- ریسپانسیو ---------- */
+@media (max-width: 768px) {
+  .container { flex-direction: column; padding: 10px; }
+  nav { width: 100%; margin-bottom: 20px; }
+  main { min-height: 600px; }
+}
+
+/* ---------- لایت باکس ---------- */
+.lightbox {
+  display: none;
+  position: fixed;
+  top:0; left:0; width:100vw; height:100vh;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(5px);
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  flex-direction: column;
+}
+
+.lightbox img {
+  max-width: 80%;
+  max-height: 80%;
+  border-radius: 10px;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.3);
+}
+
+.close-btn, .nav-btn {
+  position: absolute;
+  font-size: 2rem;
+  color: #fff;
+  cursor: pointer;
+}
+
+.close-btn { top: 20px; right: 30px; }
+.prev-btn { top: 50%; left: 20px; transform: translateY(-50%); }
+.next-btn { top: 50%; right: 20px; transform: translateY(-50%); }
+
+/* ---------- ویدیو ---------- */
+.video-container { 
+  display: flex; 
+  justify-content: center;
+  gap: 20px; 
+  flex-wrap: wrap;
+  margin: 20px auto; 
+  }
+.video-box { 
+   width: 95%;
+   max-width: 600px;
+   margin: 20px auto;
+   background-color: #fefcf8; 
+   border-radius: 10px;
+   box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+   padding: 15px; 
+   display: flex; 
+   flex-direction: column; 
+   gap: 20px;
+   }
+.video-slider { 
+  position: relative; 
+  width: 600px; 
+  height: 380px;
+  margin: auto; 
+  background: #000; 
+  overflow: hidden; 
+  border-radius: 10px;
+ }
+.video-slider video { 
+  position: absolute; 
+  top: 0; left: 0; 
+  width: 100%; 
+  height: 360px; 
+  object-fit: cover; 
+  display: none;
+ }
+.video-slider video.active { 
+  display: block; 
+}
+.video-dots { 
+  position: absolute; 
+  bottom: 15px; 
+  width: 100%; 
+  display: flex; 
+  justify-content: center; 
+  gap: 10px; 
+}
+.video-dots button {
+   width: 12px; 
+   height: 12px; 
+   border-radius: 50%; 
+   border: none; 
+   background: rgba(255,255,255,0.5); 
+   cursor: pointer; 
+   transition: background 0.3s, transform 0.2s; 
+}
+.video-dots button.active { 
+  background: white; 
+  transform: scale(1.3); 
+}
+
+/* ---------- تبلیغات ---------- */
+.ad-wrapper { 
+  position: relative; 
+  width: 100%; height: 190px; overflow: hidden; border-radius: 8px; box-shadow: 0 3px 8px rgba(0,0,0,0.2); background: #000; }
+.ad-track { 
+  display: flex; 
+  transition: transform 0.6s ease-in-out;
+   height: 100%; }
+.ad-track img { width: 100%; height: 100%; flex-shrink: 0; object-fit: cover; }
+.ad-buttons { position: absolute; bottom: 10px; width: 100%; display: flex; justify-content: center; gap: 8px; }
+.ad-buttons button { width: 10px; height: 10px; border-radius: 50%; border: none; background: rgba(255,255,255,0.6); cursor: pointer; transition: background 0.3s, transform 0.2s; }
+.ad-buttons button.active { background: #ff9800; transform: scale(1.2); }
+.offer{
+  width: 90%;
+  height: 160px;
+  margin: 10px auto;
+  background-color: #f82542;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  font-size: 1.2rem;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 110px;
+}
+.stories-container {
+      display: flex;
+      gap: 40px;
+      overflow-x: auto;
+      padding: 10px;
+      width: 100%;
+      justify-content: center;
+    }
+
+    .story {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      border: 3px solid #004080;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.2s;
+      flex-shrink: 0;
+    }
+
+    .story:hover {
+      transform: scale(1.1);
+    }
+
+    .story img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* modal */
+    .video-modal {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.9);
+      justify-content: center;
+      align-items: center;
+      z-index: 1000;
+      flex-direction: column;
+    }
+
+    .video-modal video {
+      max-width: 90%;
+      max-height: 80%;
+      border-radius: 15px;
+      margin-bottom: 20px;
+    }
+
+    .close-btn {
+      position: absolute;
+      top: 20px;
+      right: 30px;
+      font-size: 30px;
+      cursor: pointer;
+      color: #fff;
+    }
+
+    .progress-bar {
+      display: flex;
+      gap: 5px;
+      width: 90%;
+      margin-bottom: 10px;
+    }
+
+    .bar {
+      flex: 1;
+      height: 4px;
+      background: rgba(255,255,255,0.3);
+      border-radius: 2px;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      width: 0;
+      height: 100%;
+      background: #ff0055;
+      transition: width linear;
+    }

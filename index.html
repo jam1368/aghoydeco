@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>سایت دکوراسیون </title>
+
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazir-font@v30.1.0/dist/font-face.css" rel="stylesheet" />
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/yekan-bakh-font@v1.0.0/css/yekanbakh.min.css" rel="stylesheet" />
+<link href="css/style.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+
+<header>
+  <img src="/img/logo.png" class="logo">
+  <p class="logo-text">   طراح و مجری دکوراسیون داخلی و نما </p>
+     <b class="text-inst">@aghoy_design</b> <img src="/img/instagram.png" class="logo-inst"> 
+     <form class="search-container" action="/search" method="get">
+    <input type="search" name="q" placeholder="جستجو..." />
+    <svg viewBox="0 0 24 24" stroke="#004080" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <circle cx="11" cy="11" r="7"/>
+      <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+    </svg>
+  </form>
+</header>
+
+<!-- اسلایدر -->
+<div class="slider-container">
+  <div class="custom-slides">
+    <img src="/img/parket.jpg" alt="تصویر 1">
+    <img src="img/images2.jfif" alt="تصویر 2">
+    <img src="/img/ad-1.jpg" alt="تصویر 3">
+   </div>
+   <div class="custom-dots">
+    <span class="custom-dot active" onclick="currentSlide(0)"></span>
+    <span class="custom-dot" onclick="currentSlide(1)"></span>
+    <span class="custom-dot" onclick="currentSlide(2)"></span>
+  </div>
+</div>
+<div class="stories-container">
+    <div class="story" data-index="0">
+      <img src="images/thumb1.jpg" alt="story1">
+    </div>
+    <div class="story" data-index="1">
+      <img src="images/thumb2.jpg" alt="story2">
+    </div>
+    <div class="story" data-index="2">
+      <img src="images/thumb3.jpg" alt="story3">
+    </div>
+    <div class="story" data-index="3">
+      <img src="images/thumb1.jpg" alt="story1">
+    </div>
+    <div class="story" data-index="4">
+      <img src="images/thumb1.jpg" alt="story1">
+    </div>
+    <div class="story" data-index="5">
+      <img src="images/thumb1.jpg" alt="story1">
+    </div>
+    <div class="story" data-index="6">
+      <img src="images/thumb1.jpg" alt="story1">
+    </div>
+    <div class="story" data-index="7">
+      <img src="images/thumb1.jpg" alt="story1">
+    </div>
+    <div class="story" data-index="8">
+      <img src="images/thumb1.jpg" alt="story1">
+    </div>
+  </div>
+  <!-- modal -->
+  <div class="video-modal" id="videoModal">
+    <span class="close-btn" id="closeBtn">&times;</span>
+    <div class="progress-bar" id="progressBar"></div>
+    <video id="storyVideo" playsinline></video>
+  </div>
+
+<div class="middle-box">
+   <a href="https://www.amiran.ir/fa" target="_blank"  ><img src="img/amiran.svg" class="amiran"> </a> 
+ 
+</div>
+<div class="container">
+  <nav>
+    <ul id="menu">
+
+      <!-- منوی خانه بدون زیرمنو -->
+      <li>
+        <a class="main-menu no-submenu" href="#" data-content= "  به سایت ما خوش آمدید"
+          <span class="menu-label">
+            <svg class="menu-icon" viewBox="0 0 24 24" >
+              <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+            </svg>
+            خانه
+          </span>
+        </a>
+      </li>
+
+      <!-- منوی اصلی با زیرمنو -->
+      <li>
+        <a class="main-menu" href="javascript:void(0);">
+          <span class="menu-label">
+            <svg class="menu-icon" viewBox="0 0 24 24" >
+              <path d="M4 10h16v2H4zM4 6h16v2H4zM4 14h10v2H4z"/>
+            </svg>
+            کاغذ دیواری
+          </span>
+          <span class="toggle-icon">+</span>
+        </a>
+        <ul class="submenu">
+          <li><a class="submenu-item" data-content="کاغذ دیواری طرح کلاسیک" href="#">کلاسیک</a></li>
+          <li><a class="submenu-item" data-content="کاغذ دیواری طرح مدرن" href="#">مدرن</a></li>
+          <li><a class="submenu-item" data-content="کاغذ دیواری طرح گلدار" href="#">گلدار</a></li>
+        </ul>
+      </li>
+
+      <li>
+        <a class="main-menu" href="javascript:void(0);">
+          <span class="menu-label">
+            <svg class="menu-icon" viewBox="0 0 24 24" >
+              <path d="M9 21H7a2 2 0 0 1-2-2V7h2v12h2v2zM17 21h-2v-2h2V7h-2V5h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2z"/>
+            </svg>
+            پارکت 
+          </span>
+          <span class="toggle-icon">+</span>
+        </a>
+        <ul class="submenu">
+          <li><a class="submenu-item" data-content="پارکت چوبی طبیعی" href="#">چوبی طبیعی</a></li>
+          <li><a class="submenu-item" data-content="پارکت لمینت" href="#">لمینت</a></li>
+          <li><a class="submenu-item" data-content="پارکت وینیلی" href="#">وینیلی</a></li>
+        </ul>
+      </li>
+
+      <li>
+        <a class="main-menu" href="javascript:void(0);">
+          <span class="menu-label">
+            <svg class="menu-icon" viewBox="0 0 24 24" >
+              <path d="M12 2L2 7v13h20V7l-10-5zM8 18v-4h8v4H8z"/>
+            </svg>
+            شومینه
+          </span>
+          <span class="toggle-icon">+</span>
+        </a>
+        <ul class="submenu">
+          <li><a class="submenu-item" data-content="شومینه گازی" href="#">گازی</a></li>
+          <li><a class="submenu-item" data-content="شومینه چوبی" href="#">چوبی</a></li>
+        </ul>
+      </li>
+      <li>
+        <a class="main-menu" href="javascript:void(0);">
+          <span class="menu-label">
+            <svg class="menu-icon" viewBox="0 0 24 24" >
+              <path d="M4 10h16v2H4zM4 6h16v2H4zM4 14h10v2H4z"/>
+            </svg>
+            کناف 
+          </span>
+          <span class="toggle-icon">+</span>
+        </a>
+        <ul class="submenu">
+          <li><a class="submenu-item" data-content="کاغذ دیواری طرح کلاسیک" href="#">کلاسیک</a></li>
+          <li><a class="submenu-item" data-content="کاغذ دیواری طرح مدرن" href="#">مدرن</a></li>
+          <li><a class="submenu-item" data-content="کاغذ دیواری طرح گلدار" href="#">گلدار</a></li>
+        </ul>
+      <li>
+        <a class="main-menu" href="javascript:void(0);">
+          <span class="menu-label">
+            <svg class="menu-icon" viewBox="0 0 24 24" >
+              <path d="M4 10h16v2H4zM4 6h16v2H4zM4 14h10v2H4z"/>
+            </svg>
+            کاغذ دیواری
+          </span>
+          <span class="toggle-icon">+</span>
+        </a>
+        <ul class="submenu">
+          <li><a class="submenu-item" data-content="کاغذ دیواری طرح کلاسیک" href="#">کلاسیک</a></li>
+          <li><a class="submenu-item" data-content="کاغذ دیواری طرح مدرن" href="#">مدرن</a></li>
+          <li><a class="submenu-item" data-content="کاغذ دیواری طرح گلدار" href="#">گلدار</a></li>
+        </ul>
+    </ul>
+  </nav>
+
+ <main id="main-content">
+  <!-- محتوا خالی می‌ماند، جاوااسکریپت مقدار پیش‌فرض را قرار می‌دهد -->
+</main>
+
+</div>
+
+    <div class="middle-box1">
+      <div class="vector-item">
+    <img src="/img/iedea.png" alt="وکتور 1">
+    <p> از ایده تا اجرا</p>
+  </div>
+      <div class="vector-item">
+    <img src="/img/guarantee1.png" alt="وکتور 2">
+    <p>ضمانت اصل بودن کالا</p>
+  </div>
+  <div class="vector-item">
+    <img src="/img/prj.webp" alt="وکتور 3">
+    <p>اجرای پروژه های ساختمانی</p>
+  </div>
+  <div class="vector-item">
+    <img src="/img/VE-873.png" alt="وکتور 4">
+    <p>کادری مجرب</p>
+  </div>
+  <div class="vector-item">
+    <img src="/img/Support.png" alt="وکتور 2">
+    <p>پشتیبانی و مشاوره</p>
+  </div>
+</div>
+
+
+
+<div class="project-box" id="project">
+  <div class="titr-project">دکوراسیون داخلی</div>
+    
+  <div class="project-items">
+    <div class="view-box" data-images='["https://picsum.photos/id/1015/600/400","https://picsum.photos/id/1016/600/400","https://picsum.photos/id/1018/600/400"]'>
+      <img src="img/OIP (1).webp" alt="">
+    </div>
+    <div class="view-box" data-images='["https://picsum.photos/id/1025/600/400","https://picsum.photos/id/1026/600/400"]'>
+      <img src="https://picsum.photos/id/1025/600/400" alt="">
+    </div>
+    <div class="view-box" data-images='["https://picsum.photos/id/1035/600/400","https://picsum.photos/id/1036/600/400","https://picsum.photos/id/1037/600/400"]'>
+      <img src="https://picsum.photos/id/1035/600/400" alt="">
+    </div>
+    <div class="view-box" data-images='["https://picsum.photos/id/1035/600/400","https://picsum.photos/id/1036/600/400","https://picsum.photos/id/1037/600/400"]'>
+      <img src="https://picsum.photos/id/1035/600/400" alt="">
+    </div>
+  </div>
+  <div class="lightbox" id="lightbox">
+  <span class="close-btn" id="closeBtn">&times;</span>
+  <span class="nav-btn prev-btn" id="prevBtn">&#10094;</span>
+  <img id="lightboxImg" src="" alt="">
+  <span class="nav-btn next-btn" id="nextBtn">&#10095;</span>
+</div>
+
+  <div class="titr-project">پروژه‌های ساختمانی</div>
+    
+  <div class="project-items">
+    <div class="view-box"><img src="img/OIP (2).jpg"  height="230px"> </div>
+    <div class="view-box"><img src="img/OIP (2).webp"  height="230px"> </div>
+    <div class="view-box"><img src="img/OIP (2).webp"  height="230px"></div>
+    <div class="view-box"><img src="img/OIP (2).webp"  height="230px"></div>
+  </div>
+  </div>
+</div>
+</div>
+<div class="video-container">
+  <div class="video-box">
+  <div class="video-slider">
+    <div class="video-slider">
+  <video src="/video/video1.mp4" class="active" controls></video>
+  <video src="/video/video1.mp4" class="active" controls></video>
+  <video src="video3.mp4"></video>
+  <div class="video-dots"></div> <!-- حتما اینجا باشد -->
+</div>
+  </div>
+  <div class="video-dots"></div>
+</div>
+<div class="video-box">
+  <!-- اسلایدر اول -->
+  <div class="ad-wrapper">
+    <div class="ad-track">
+      <img src="/img/ad-1.jpg" alt="تبلیغ 1">
+      <img src="/img/ad-2.jpg" alt="تبلیغ 2">
+      <img src="ad3.jpg" alt="تبلیغ 3">
+    </div>
+    <div class="ad-buttons"></div>
+  </div>
+
+  <!-- اسلایدر دوم -->
+  <div class="ad-wrapper">
+    <div class="ad-track">
+      <img src="/img/ad-1.jpg" alt="تبلیغ 1">
+      <img src="/img/ad-2.jpg" alt="تبلیغ 2">
+      <img src="ad3.jpg" alt="تبلیغ 3">
+    </div>
+    <div class="ad-buttons"></div>
+  </div>
+</div>
+
+</div>
+<footer>
+  <p>تمام حقوق برای سایت محفوظ است © 2025</p>
+</footer>
+
+<script src="/script/index.js"></script>
+
+</body>
+</html>
